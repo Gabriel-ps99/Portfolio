@@ -4,8 +4,8 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig({
-  // GitHub Pages serves the site from /<repo-name>/
-  base: '/Portfolio/',
+  // Domínio próprio (devgabrielsilva.com.br): o site fica na raiz
+  base: '/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
