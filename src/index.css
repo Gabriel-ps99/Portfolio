@@ -11,6 +11,12 @@
 }
 
 @layer base {
+  /* Base de 18px (em vez de 16px): como os tamanhos do site são em rem,
+     textos, espaços e botões crescem juntos. Ajuda quem enxerga mal. */
+  html {
+    font-size: 112.5%;
+  }
+
   :root {
     --background: #030303;
     --foreground: #F5F5F5;

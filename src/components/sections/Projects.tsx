@@ -23,7 +23,7 @@ export function Projects() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-          className="text-neutral-400 text-lg md:text-xl w-full md:w-1/2 leading-relaxed text-balance"
+          className="text-neutral-300 text-lg md:text-xl w-full md:w-1/2 leading-relaxed text-balance"
         >
           {projects.intro}
         </motion.p>
@@ -58,12 +58,12 @@ export function Projects() {
                   <h3 className="font-display text-2xl md:text-4xl tracking-tight uppercase">
                     {project.name}
                   </h3>
-                  <p className="text-neutral-500 font-mono text-sm uppercase tracking-wider">
+                  <p className="text-neutral-400 font-mono text-sm uppercase tracking-wider">
                     {project.category}
                   </p>
                 </div>
 
-                <p className="text-neutral-400 leading-relaxed max-w-2xl">{project.desc}</p>
+                <p className="text-neutral-300 leading-relaxed max-w-2xl">{project.desc}</p>
 
                 <ul className="flex flex-wrap gap-2">
                   {project.stack.map((s) => (
@@ -92,7 +92,7 @@ export function Projects() {
                       href={project.repo}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 border-b border-neutral-600 pb-1 text-neutral-400 hover:text-white hover:border-white transition-colors"
+                      className="inline-flex items-center gap-1 border-b border-neutral-600 pb-1 text-neutral-300 hover:text-white hover:border-white transition-colors"
                     >
                       {projects.code} <ArrowUpRight size={16} />
                     </a>
@@ -124,7 +124,7 @@ export function Projects() {
                 )}
 
                 <div className="flex flex-col gap-3">
-                  <p className="text-neutral-500 font-mono text-sm uppercase tracking-wider">
+                  <p className="text-neutral-400 font-mono text-sm uppercase tracking-wider">
                     {project.category}
                   </p>
                   <h3 className="font-display text-3xl md:text-5xl tracking-tight uppercase">
@@ -132,7 +132,7 @@ export function Projects() {
                   </h3>
                 </div>
 
-                <p className="text-neutral-400 text-lg leading-relaxed">{project.desc}</p>
+                <p className="text-neutral-300 text-lg leading-relaxed">{project.desc}</p>
 
                 <ul className="flex flex-wrap gap-2">
                   {project.stack.map((s) => (
@@ -148,7 +148,7 @@ export function Projects() {
 
               {"areas" in project && project.areas.length > 0 && (
                 <div className="md:col-span-2 flex flex-col gap-4 border-t border-neutral-800 pt-8 md:border-t-0 md:border-l md:pt-0 md:pl-12">
-                  <span className="font-mono text-xs uppercase tracking-widest text-neutral-500">
+                  <span className="font-mono text-xs uppercase tracking-widest text-neutral-400">
                     {projects.areasLabel}
                   </span>
                   <ul>

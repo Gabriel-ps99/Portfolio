@@ -30,17 +30,17 @@ export function Experience() {
             className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-12 py-12 border-b border-neutral-900"
           >
             <div className="flex flex-col gap-2">
-              <span className="font-mono text-xs text-neutral-500 uppercase tracking-widest">
+              <span className="font-mono text-xs text-neutral-400 uppercase tracking-widest">
                 {job.period}
               </span>
               <h3 className="font-display text-2xl font-medium uppercase">{job.role}</h3>
-              <p className="text-neutral-400 text-sm">{job.company}</p>
+              <p className="text-neutral-300 text-sm">{job.company}</p>
             </div>
 
-            <ul className="md:col-span-2 flex flex-col gap-3 text-neutral-400 leading-relaxed">
+            <ul className="md:col-span-2 flex flex-col gap-3 text-neutral-300 leading-relaxed">
               {job.bullets.map((b) => (
                 <li key={b} className="flex gap-3">
-                  <span className="text-neutral-600 select-none">—</span>
+                  <span className="text-neutral-500 select-none">—</span>
                   <span>{b}</span>
                 </li>
               ))}

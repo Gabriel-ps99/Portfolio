@@ -41,7 +41,7 @@ export function About() {
           <motion.p
             {...reveal}
             transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className="text-neutral-400 text-lg md:text-xl leading-relaxed text-balance"
+            className="text-neutral-300 text-lg md:text-xl leading-relaxed text-balance"
           >
             {about.text}
           </motion.p>
@@ -52,26 +52,26 @@ export function About() {
             className="grid grid-cols-1 sm:grid-cols-2 gap-10 border-t border-neutral-900 pt-10"
           >
             <div className="flex flex-col gap-4">
-              <span className="font-mono text-xs uppercase tracking-widest text-neutral-500">
+              <span className="font-mono text-xs uppercase tracking-widest text-neutral-400">
                 {about.education}
               </span>
               {about.degrees.map((d) => (
                 <div key={d.name}>
                   <p className="font-medium">{d.name}</p>
-                  <p className="text-neutral-400 text-sm">{d.place}</p>
-                  <p className="text-neutral-500 text-xs font-mono mt-1">{d.period}</p>
+                  <p className="text-neutral-300 text-sm">{d.place}</p>
+                  <p className="text-neutral-400 text-xs font-mono mt-1">{d.period}</p>
                 </div>
               ))}
             </div>
 
             <div className="flex flex-col gap-4">
-              <span className="font-mono text-xs uppercase tracking-widest text-neutral-500">
+              <span className="font-mono text-xs uppercase tracking-widest text-neutral-400">
                 {about.languages}
               </span>
               {about.langList.map((l) => (
                 <div key={l.name}>
                   <p className="font-medium">{l.name}</p>
-                  <p className="text-neutral-400 text-sm">{l.level}</p>
+                  <p className="text-neutral-300 text-sm">{l.level}</p>
                 </div>
               ))}
             </div>

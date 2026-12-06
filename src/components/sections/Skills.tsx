@@ -22,7 +22,7 @@ export function Skills() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-          className="text-neutral-400 text-lg md:text-xl w-full md:w-1/2 leading-relaxed text-balance"
+          className="text-neutral-300 text-lg md:text-xl w-full md:w-1/2 leading-relaxed text-balance"
         >
           {skills.intro}
         </motion.p>
@@ -41,7 +41,7 @@ export function Skills() {
             <div className="absolute inset-0 bg-neutral-900/30 transform -translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-[0.16,1,0.3,1] -z-10" />
 
             <div className="flex items-center gap-8 md:gap-16 w-full md:w-auto">
-              <span className="font-mono text-sm text-neutral-500 group-hover:text-white transition-colors duration-300">
+              <span className="font-mono text-sm text-neutral-400 group-hover:text-white transition-colors duration-300">
                 {String(index + 1).padStart(2, "0")}
               </span>
               <h3 className="font-display text-3xl md:text-5xl font-medium tracking-tight group-hover:translate-x-4 transition-transform duration-500 ease-[0.16,1,0.3,1]">
